@@ -3,7 +3,11 @@ import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BYEONGMIN",
+  title: {
+    default: "전병민 | 프론트엔드 개발자",
+    template: "%s | 전병민",
+  },
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
