@@ -11,7 +11,7 @@ import { notion } from "./client";
 
 type DataSourceEnv =
   | "NOTION_DS_PROFILE"
-  | "NOTION_DS_PROJECTS"
+  | "NOTION_DS_CASES"
   | "NOTION_DS_EXPERIENCES"
   | "NOTION_DS_CAREER"
   | "NOTION_DS_SKILLS";
